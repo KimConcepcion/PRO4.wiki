@@ -1,2 +1,2 @@
-### __Lasse A. Frederiksen__
-### __Kim C. Nielsen__
+### _Lasse A. Frederiksen_
+### _Kim C. Nielsen_
